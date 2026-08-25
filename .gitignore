@@ -1,0 +1,8 @@
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+.DS_Store
+
+# 回放产物：可由 `swift run odyssey-replay` + `tools/render_replay.py` 重新生成
+build/

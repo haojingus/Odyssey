@@ -1,0 +1,29 @@
+name: CI
+
+on: [push, pull_request]
+
+jobs:
+  # 核心层：Linux 就能编译与测试。Codex 的主战场。
+  core-linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: swift-actions/setup-swift@v2
+        with:
+          swift-version: "5.9"
+      - name: Assert no Apple-only imports in Core
+        run: |
+          if grep -rEn '^\s*import (SpriteKit|UIKit|AppKit|CoreGraphics)' Sources/OdysseyCore; then
+            echo "::error::OdysseyCore 不得依赖 Apple 专有框架（实现规格 §1.1）"
+            exit 1
+          fi
+      - run: swift build
+      - run: swift test
+
+  # 全量：macOS runner。渲染层与 App 层的唯一验证途径。
+  full-macos:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift build
+      - run: swift test

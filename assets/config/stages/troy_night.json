@@ -1,0 +1,47 @@
+{
+  "id": "troy_night",
+  "width": 3200,
+  "tokenBudget": 2,
+  "bands": [
+    { "fromX": 0,    "depthMin": 20, "depthMax": 100 },
+    { "fromX": 780,  "depthMin": 0,  "depthMax": 120 },
+    { "fromX": 2300, "depthMin": 10, "depthMax": 110 },
+    { "fromX": 2800, "depthMin": 0,  "depthMax": 120 }
+  ],
+  "gates": [
+    { "x": 300,  "tokenBudget": 1, "waves": [
+      { "spawn": [ { "id": "trojan_sword", "x": 620, "y": 60, "delay": 0, "aggression": 0.35 } ] } ] },
+
+    { "x": 780,  "tokenBudget": 1, "waves": [
+      { "spawn": [ { "id": "trojan_sword", "x": 1080, "y": 20,  "delay": 0  },
+                   { "id": "trojan_sword", "x": 1120, "y": 100, "delay": 40 } ] } ] },
+
+    { "x": 1200, "waves": [
+      { "spawn": [ { "id": "trojan_sword", "x": 1520, "y": 30,  "delay": 0  },
+                   { "id": "trojan_sword", "x": 1560, "y": 90,  "delay": 25 },
+                   { "id": "trojan_sword", "x": 860,  "y": 60,  "delay": 60 },
+                   { "id": "trojan_sword", "x": 1600, "y": 55,  "delay": 90 } ] } ] },
+
+    { "x": 1750, "waves": [
+      { "spawn": [ { "id": "trojan_shield","x": 2070, "y": 60,  "delay": 0  },
+                   { "id": "trojan_sword", "x": 2110, "y": 25,  "delay": 30 },
+                   { "id": "trojan_sword", "x": 2130, "y": 95,  "delay": 30 } ] } ] },
+
+    { "x": 2300, "pickups": [ { "id": "spear", "x": 2480, "y": 70 } ],
+      "waves": [
+      { "spawn": [ { "id": "trojan_sword", "x": 2620, "y": 30, "delay": 0  },
+                   { "id": "trojan_sword", "x": 2660, "y": 90, "delay": 20 },
+                   { "id": "trojan_shield","x": 2700, "y": 60, "delay": 50 } ] },
+      { "spawn": [ { "id": "trojan_sword", "x": 2180, "y": 40, "delay": 0  },
+                   { "id": "trojan_sword", "x": 2640, "y": 80, "delay": 15 } ] } ] },
+
+    { "x": 2800, "tokenBudget": 1, "boss": true, "waves": [
+      { "spawn": [ { "id": "deiphobus", "x": 3080, "y": 60, "delay": 0 } ] } ] }
+  ],
+  "layers": [
+    { "img": "troy_bg_far",  "parallax": 0.25 },
+    { "img": "troy_bg_mid",  "parallax": 0.55 },
+    { "img": "troy_ground",  "parallax": 1.00 },
+    { "img": "troy_fg_smoke","parallax": 1.35 }
+  ]
+}

@@ -1,0 +1,1198 @@
+{
+  "id": "odysseus",
+  "canvas": {
+    "w": 768,
+    "h": 768,
+    "scale": 3
+  },
+  "height": 150,
+  "depthRadius": 14,
+  "hp": 100,
+  "walkSpeed": 2.4,
+  "dashSpeed": 5.6,
+  "jumpV0": 9.5,
+  "specialCost": 12,
+  "arrowMax": 8,
+  "unthrowable": false,
+  "actions": {
+    "idle": {
+      "loop": true,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 8
+        },
+        {
+          "img": "002",
+          "hold": 8
+        },
+        {
+          "img": "003",
+          "hold": 8
+        },
+        {
+          "img": "004",
+          "hold": 8
+        }
+      ],
+      "hurt": [
+        {
+          "x": -8,
+          "y": 0,
+          "w": 26,
+          "h": 148
+        }
+      ]
+    },
+    "walk": {
+      "loop": true,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 5
+        },
+        {
+          "img": "002",
+          "hold": 5
+        },
+        {
+          "img": "003",
+          "hold": 5
+        },
+        {
+          "img": "004",
+          "hold": 5
+        },
+        {
+          "img": "005",
+          "hold": 5
+        },
+        {
+          "img": "006",
+          "hold": 5
+        }
+      ],
+      "hurt": [
+        {
+          "x": -8,
+          "y": 0,
+          "w": 26,
+          "h": 148
+        }
+      ]
+    },
+    "dash": {
+      "loop": true,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 4
+        },
+        {
+          "img": "002",
+          "hold": 4
+        },
+        {
+          "img": "003",
+          "hold": 4
+        },
+        {
+          "img": "004",
+          "hold": 4
+        }
+      ],
+      "hurt": [
+        {
+          "x": -8,
+          "y": 0,
+          "w": 39,
+          "h": 141
+        }
+      ]
+    },
+    "atk1": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 4
+        },
+        {
+          "img": "002",
+          "hold": 2
+        },
+        {
+          "img": "003",
+          "hold": 3,
+          "hit": [
+            {
+              "x": 71,
+              "y": 106,
+              "w": 34,
+              "h": 45
+            }
+          ],
+          "dmg": 8,
+          "hitstop": 3,
+          "hitstun": 8,
+          "knock": {
+            "x": 3.2,
+            "z": 0
+          },
+          "fx": "hit_slash"
+        },
+        {
+          "img": "004",
+          "hold": 6
+        },
+        {
+          "img": "005",
+          "hold": 7
+        }
+      ],
+      "hurt": [
+        {
+          "x": -15,
+          "y": 0,
+          "w": 23,
+          "h": 145
+        }
+      ],
+      "cancelFrom": 16,
+      "cancelInto": [
+        "atk2",
+        "dash",
+        "parry",
+        "grab"
+      ],
+      "move": [
+        0,
+        0,
+        1.4,
+        0.4,
+        0
+      ]
+    },
+    "atk2": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 4
+        },
+        {
+          "img": "002",
+          "hold": 3
+        },
+        {
+          "img": "003",
+          "hold": 3,
+          "hit": [
+            {
+              "x": 49,
+              "y": 6,
+              "w": 25,
+              "h": 50
+            }
+          ],
+          "dmg": 8,
+          "hitstop": 3,
+          "hitstun": 8,
+          "knock": {
+            "x": 3.2,
+            "z": 0
+          },
+          "fx": "hit_slash"
+        },
+        {
+          "img": "004",
+          "hold": 6
+        },
+        {
+          "img": "005",
+          "hold": 6
+        }
+      ],
+      "hurt": [
+        {
+          "x": -9,
+          "y": 0,
+          "w": 22,
+          "h": 149
+        }
+      ],
+      "cancelFrom": 16,
+      "cancelInto": [
+        "atk3",
+        "dash",
+        "parry"
+      ],
+      "move": [
+        0,
+        0,
+        1.2,
+        0.3,
+        0
+      ]
+    },
+    "atk3": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 3
+        },
+        {
+          "img": "002",
+          "hold": 3
+        },
+        {
+          "img": "003",
+          "hold": 3
+        },
+        {
+          "img": "004",
+          "hold": 4,
+          "hit": [
+            {
+              "x": 18,
+              "y": 183,
+              "w": 6,
+              "h": 55
+            }
+          ],
+          "dmg": 8,
+          "hitstop": 3,
+          "hitstun": 8,
+          "knock": {
+            "x": 3.2,
+            "z": 0
+          },
+          "fx": "hit_slash"
+        },
+        {
+          "img": "005",
+          "hold": 4
+        },
+        {
+          "img": "006",
+          "hold": 5
+        },
+        {
+          "img": "007",
+          "hold": 5
+        }
+      ],
+      "hurt": [
+        {
+          "x": -8,
+          "y": 0,
+          "w": 47,
+          "h": 124
+        }
+      ],
+      "cancelFrom": 20,
+      "cancelInto": [
+        "dash",
+        "parry"
+      ],
+      "move": [
+        0,
+        0,
+        0.6,
+        0.2,
+        0,
+        0,
+        0
+      ]
+    },
+    "hurt": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 3
+        },
+        {
+          "img": "002",
+          "hold": 3
+        },
+        {
+          "img": "003",
+          "hold": 4
+        }
+      ],
+      "hurt": [
+        {
+          "x": -34,
+          "y": 0,
+          "w": 39,
+          "h": 145
+        }
+      ]
+    },
+    "launch": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 3
+        },
+        {
+          "img": "002",
+          "hold": 3
+        }
+      ],
+      "hurt": [
+        {
+          "x": -56,
+          "y": 0,
+          "w": 59,
+          "h": 139
+        }
+      ]
+    },
+    "air": {
+      "loop": true,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 4
+        },
+        {
+          "img": "002",
+          "hold": 4
+        }
+      ],
+      "hurt": [
+        {
+          "x": -68,
+          "y": 0,
+          "w": 76,
+          "h": 122
+        }
+      ]
+    },
+    "bounce": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 3
+        },
+        {
+          "img": "002",
+          "hold": 3
+        },
+        {
+          "img": "003",
+          "hold": 4
+        },
+        {
+          "img": "004",
+          "hold": 4
+        }
+      ],
+      "hurt": [
+        {
+          "x": -72,
+          "y": 0,
+          "w": 80,
+          "h": 104
+        }
+      ]
+    },
+    "down": {
+      "loop": true,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 10
+        },
+        {
+          "img": "002",
+          "hold": 10
+        }
+      ],
+      "hurt": [
+        {
+          "x": -74,
+          "y": 0,
+          "w": 82,
+          "h": 50
+        }
+      ]
+    },
+    "standup": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 4
+        },
+        {
+          "img": "002",
+          "hold": 4
+        },
+        {
+          "img": "003",
+          "hold": 4
+        },
+        {
+          "img": "004",
+          "hold": 4
+        },
+        {
+          "img": "005",
+          "hold": 5
+        }
+      ],
+      "hurt": [
+        {
+          "x": -74,
+          "y": 0,
+          "w": 82,
+          "h": 50
+        }
+      ]
+    },
+    "parry": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 3
+        },
+        {
+          "img": "002",
+          "hold": 3
+        },
+        {
+          "img": "003",
+          "hold": 4
+        },
+        {
+          "img": "004",
+          "hold": 5
+        }
+      ],
+      "hurt": [
+        {
+          "x": -8,
+          "y": 0,
+          "w": 22,
+          "h": 148
+        }
+      ]
+    },
+    "special": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 3
+        },
+        {
+          "img": "002",
+          "hold": 4
+        },
+        {
+          "img": "003",
+          "hold": 4
+        },
+        {
+          "img": "004",
+          "hold": 3
+        },
+        {
+          "img": "005",
+          "hold": 3
+        },
+        {
+          "img": "006",
+          "hold": 3,
+          "hit": [
+            {
+              "x": 80,
+              "y": 126,
+              "w": 37,
+              "h": 43
+            }
+          ],
+          "dmg": 8,
+          "hitstop": 3,
+          "hitstun": 8,
+          "knock": {
+            "x": 3.2,
+            "z": 0
+          },
+          "fx": "hit_slash"
+        },
+        {
+          "img": "007",
+          "hold": 3,
+          "hit": [
+            {
+              "x": -106,
+              "y": 137,
+              "w": 53,
+              "h": 18
+            }
+          ],
+          "dmg": 8,
+          "hitstop": 3,
+          "hitstun": 8,
+          "knock": {
+            "x": 3.2,
+            "z": 0
+          },
+          "fx": "hit_slash"
+        },
+        {
+          "img": "008",
+          "hold": 3,
+          "hit": [
+            {
+              "x": 17,
+              "y": 180,
+              "w": 8,
+              "h": 55
+            }
+          ],
+          "dmg": 8,
+          "hitstop": 3,
+          "hitstun": 8,
+          "knock": {
+            "x": 3.2,
+            "z": 0
+          },
+          "fx": "hit_slash"
+        },
+        {
+          "img": "009",
+          "hold": 4,
+          "hit": [
+            {
+              "x": 47,
+              "y": 2,
+              "w": 20,
+              "h": 52
+            }
+          ],
+          "dmg": 8,
+          "hitstop": 3,
+          "hitstun": 8,
+          "knock": {
+            "x": 3.2,
+            "z": 0
+          },
+          "fx": "hit_slash"
+        },
+        {
+          "img": "010",
+          "hold": 5
+        },
+        {
+          "img": "011",
+          "hold": 5
+        },
+        {
+          "img": "012",
+          "hold": 6
+        }
+      ],
+      "hurt": [
+        {
+          "x": -8,
+          "y": 0,
+          "w": 32,
+          "h": 146
+        }
+      ],
+      "move": [
+        0,
+        -0.4,
+        0,
+        1.2,
+        2.2,
+        1.8,
+        0.8,
+        1.4,
+        0.6,
+        0,
+        0,
+        0
+      ]
+    },
+    "jumpup": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 3
+        },
+        {
+          "img": "002",
+          "hold": 3
+        }
+      ],
+      "hurt": [
+        {
+          "x": -8,
+          "y": 0,
+          "w": 32,
+          "h": 148
+        }
+      ],
+      "cancelFrom": 1,
+      "cancelInto": [
+        "jumpatk"
+      ]
+    },
+    "jumptop": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 4
+        }
+      ],
+      "hurt": [
+        {
+          "x": -8,
+          "y": 0,
+          "w": 26,
+          "h": 152
+        }
+      ],
+      "cancelFrom": 1,
+      "cancelInto": [
+        "jumpatk"
+      ]
+    },
+    "jumpfall": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 3
+        },
+        {
+          "img": "002",
+          "hold": 3
+        }
+      ],
+      "hurt": [
+        {
+          "x": -8,
+          "y": 0,
+          "w": 31,
+          "h": 149
+        }
+      ],
+      "cancelFrom": 1,
+      "cancelInto": [
+        "jumpatk"
+      ]
+    },
+    "jumpland": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 3
+        },
+        {
+          "img": "002",
+          "hold": 4
+        },
+        {
+          "img": "003",
+          "hold": 4
+        }
+      ],
+      "hurt": [
+        {
+          "x": -8,
+          "y": 0,
+          "w": 43,
+          "h": 130
+        }
+      ]
+    },
+    "jumpatk": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 3
+        },
+        {
+          "img": "002",
+          "hold": 2
+        },
+        {
+          "img": "003",
+          "hold": 3,
+          "hit": [
+            {
+              "x": 60,
+              "y": 31,
+              "w": 37,
+              "h": 43
+            }
+          ],
+          "dmg": 8,
+          "hitstop": 3,
+          "hitstun": 8,
+          "knock": {
+            "x": 3.2,
+            "z": 0
+          },
+          "fx": "hit_slash"
+        },
+        {
+          "img": "004",
+          "hold": 4
+        }
+      ],
+      "hurt": [
+        {
+          "x": -9,
+          "y": 0,
+          "w": 22,
+          "h": 151
+        }
+      ]
+    },
+    "chargehold": {
+      "loop": true,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 6
+        },
+        {
+          "img": "002",
+          "hold": 6
+        }
+      ],
+      "hurt": [
+        {
+          "x": -14,
+          "y": 0,
+          "w": 22,
+          "h": 146
+        }
+      ]
+    },
+    "chargerel": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 4
+        },
+        {
+          "img": "002",
+          "hold": 3
+        },
+        {
+          "img": "003",
+          "hold": 3
+        },
+        {
+          "img": "004",
+          "hold": 4,
+          "hit": [
+            {
+              "x": 53,
+              "y": 3,
+              "w": 27,
+              "h": 50
+            }
+          ],
+          "dmg": 8,
+          "hitstop": 3,
+          "hitstun": 8,
+          "knock": {
+            "x": 3.2,
+            "z": 0
+          },
+          "fx": "hit_slash"
+        },
+        {
+          "img": "005",
+          "hold": 4
+        },
+        {
+          "img": "006",
+          "hold": 4
+        },
+        {
+          "img": "007",
+          "hold": 5
+        },
+        {
+          "img": "008",
+          "hold": 5
+        }
+      ],
+      "hurt": [
+        {
+          "x": -15,
+          "y": 0,
+          "w": 23,
+          "h": 146
+        }
+      ],
+      "cancelFrom": 22,
+      "cancelInto": [
+        "dash",
+        "parry"
+      ],
+      "move": [
+        0,
+        0,
+        0.8,
+        1.6,
+        0.4,
+        0,
+        0,
+        0
+      ]
+    },
+    "dashatk": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 3
+        },
+        {
+          "img": "002",
+          "hold": 2
+        },
+        {
+          "img": "003",
+          "hold": 3,
+          "hit": [
+            {
+              "x": 84,
+              "y": 104,
+              "w": 44,
+              "h": 10
+            }
+          ],
+          "dmg": 8,
+          "hitstop": 3,
+          "hitstun": 8,
+          "knock": {
+            "x": 3.2,
+            "z": 0
+          },
+          "fx": "hit_slash"
+        },
+        {
+          "img": "004",
+          "hold": 5
+        },
+        {
+          "img": "005",
+          "hold": 5
+        }
+      ],
+      "hurt": [
+        {
+          "x": -8,
+          "y": 0,
+          "w": 39,
+          "h": 141
+        }
+      ],
+      "cancelFrom": 14,
+      "cancelInto": [
+        "parry"
+      ],
+      "move": [
+        1.8,
+        2.4,
+        3.0,
+        1.2,
+        0
+      ]
+    },
+    "ranged": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 4
+        },
+        {
+          "img": "002",
+          "hold": 4
+        },
+        {
+          "img": "003",
+          "hold": 6
+        },
+        {
+          "img": "004",
+          "hold": 3,
+          "hit": [
+            {
+              "x": 37,
+              "y": 89,
+              "w": 53,
+              "h": 17
+            }
+          ],
+          "dmg": 8,
+          "hitstop": 3,
+          "hitstun": 8,
+          "knock": {
+            "x": 3.2,
+            "z": 0
+          },
+          "fx": "hit_slash"
+        },
+        {
+          "img": "005",
+          "hold": 4
+        }
+      ],
+      "hurt": [
+        {
+          "x": -8,
+          "y": 0,
+          "w": 24,
+          "h": 148
+        }
+      ]
+    },
+    "grab": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 3
+        },
+        {
+          "img": "002",
+          "hold": 4
+        },
+        {
+          "img": "003",
+          "hold": 5
+        }
+      ],
+      "hurt": [
+        {
+          "x": -8,
+          "y": 0,
+          "w": 31,
+          "h": 147
+        }
+      ]
+    },
+    "throwf": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 3
+        },
+        {
+          "img": "002",
+          "hold": 3
+        },
+        {
+          "img": "003",
+          "hold": 3
+        },
+        {
+          "img": "004",
+          "hold": 4
+        },
+        {
+          "img": "005",
+          "hold": 4
+        },
+        {
+          "img": "006",
+          "hold": 5
+        }
+      ],
+      "hurt": [
+        {
+          "x": -8,
+          "y": 0,
+          "w": 27,
+          "h": 147
+        }
+      ],
+      "move": [
+        0,
+        0,
+        0.6,
+        0,
+        0,
+        0
+      ]
+    },
+    "throwb": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 3
+        },
+        {
+          "img": "002",
+          "hold": 3
+        },
+        {
+          "img": "003",
+          "hold": 4
+        },
+        {
+          "img": "004",
+          "hold": 4
+        },
+        {
+          "img": "005",
+          "hold": 5
+        }
+      ],
+      "hurt": [
+        {
+          "x": -8,
+          "y": 0,
+          "w": 27,
+          "h": 147
+        }
+      ]
+    },
+    "throwd": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 3
+        },
+        {
+          "img": "002",
+          "hold": 3
+        },
+        {
+          "img": "003",
+          "hold": 3
+        },
+        {
+          "img": "004",
+          "hold": 3
+        },
+        {
+          "img": "005",
+          "hold": 4
+        },
+        {
+          "img": "006",
+          "hold": 5
+        },
+        {
+          "img": "007",
+          "hold": 5
+        }
+      ],
+      "hurt": [
+        {
+          "x": -8,
+          "y": 0,
+          "w": 27,
+          "h": 147
+        }
+      ]
+    },
+    "death": {
+      "loop": false,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 4
+        },
+        {
+          "img": "002",
+          "hold": 4
+        },
+        {
+          "img": "003",
+          "hold": 5
+        },
+        {
+          "img": "004",
+          "hold": 5
+        },
+        {
+          "img": "005",
+          "hold": 6
+        },
+        {
+          "img": "006",
+          "hold": 8
+        }
+      ],
+      "hurt": [
+        {
+          "x": -16,
+          "y": 0,
+          "w": 24,
+          "h": 148
+        }
+      ]
+    },
+    "grabbed": {
+      "loop": true,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 4
+        },
+        {
+          "img": "002",
+          "hold": 4
+        }
+      ],
+      "hurt": [
+        {
+          "x": -21,
+          "y": 0,
+          "w": 29,
+          "h": 151
+        }
+      ]
+    },
+    "thrown": {
+      "loop": true,
+      "frames": [
+        {
+          "img": "001",
+          "hold": 4
+        },
+        {
+          "img": "002",
+          "hold": 4
+        }
+      ],
+      "hurt": [
+        {
+          "x": -64,
+          "y": 0,
+          "w": 72,
+          "h": 129
+        }
+      ]
+    }
+  }
+}
